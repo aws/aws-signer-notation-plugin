@@ -36,7 +36,7 @@ func TestDebugLogger(t *testing.T) {
 		GetLogger(context.TODO()).Debug("This is a Debug log!")
 		_, err := os.ReadFile(logFilePath)
 		if err == nil {
-			t.Fatalf("debug log file found at " + logFilePath)
+			t.Fatalf("debug log file found at %s", logFilePath)
 		}
 	})
 
